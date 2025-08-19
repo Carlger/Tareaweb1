@@ -1,0 +1,47 @@
+*{ padding: 0px; margin: 0px; border: 0px;}
+.caja1{
+    background-image: linear-gradient(to right, rgb(142, 5, 196), rgb(42, 0, 228));
+    padding: 10px;
+    margin: 10px;
+}
+.caja2{
+    background-color: rgb(255, 217, 0);
+    padding: 10px;
+    margin: 10px;
+}
+.caja3{
+    background-color: rgb(15, 214, 121);
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+.caja1-1{
+    background-image: linear-gradient(to right, rgb(34, 160, 233), rgb(7, 55, 214));
+}
+.caja2-1{
+    background-color: rgb(255, 255, 0);
+    padding: 10px;
+}
+.caja2-2{
+    background-color: rgb(166, 240, 18);
+    padding: 10px;
+}
+.caja2-3{
+    background-color: rgb(92, 221, 17);
+    padding: 10px;
+}
+.caja2-4{
+    background-color: rgba(92, 221, 17, 0.644);
+    padding: 10px;
+}
+.caja2-5{
+    background-color: rgb(5, 196, 53);
+    padding: 10px;
+}   
+.caja2-6{
+    background-color: rgb(8, 177, 50);
+    padding: 10px;
+}   
+body{
+    background-image: linear-gradient(to top,rgb(0, 0, 0), rgb(117, 117, 117));
+}
